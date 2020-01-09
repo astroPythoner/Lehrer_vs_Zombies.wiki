@@ -9,11 +9,7 @@ python3 main.py
 # Notwendige Bibliotheken
 - pygame
 - pytmx
-- sys
-- os
-- json
 - pytweening
-- itertools
 
 ***
 
