@@ -1,0 +1,1 @@
+[hier](https://github.com/astroPythoner/Lehrer_vs_Zombies/blob/master/Wie%20erstellt%20man%20eine%20neue%20Karte/Anleitung.txt)
