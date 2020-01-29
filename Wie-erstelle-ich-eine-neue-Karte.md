@@ -13,7 +13,7 @@ Du kannst jetzt ein neue Karte erstellen. Um Hindernisse, Zombies, Spieler, Endg
 * Personen obstacle: Hindernis, das für jeden Spielcharakter anders ist
 * Personen objekt: Objekte die die Spieler sammeln können
 
-![](https://raw.githubusercontent.com/astroPythoner/Lehrer_vs_Zombies/master/Wie%20erstellt%20man%20eine%20neue%20Karte/Beispiel%20Tiled.png?token=AIE42JHVCLSBYO5WQZNASZ26C6DNGn)
+![](https://raw.githubusercontent.com/astroPythoner/Lehrer_vs_Zombies/master/Wie_erstellt_man_eine_neue_Karte/Beispiel%20Tiled.png)
 
 **Im Code musst du in der Datei constants.py das Array MAP_NAMES um den Namen deiner Karte erweitern**
 
